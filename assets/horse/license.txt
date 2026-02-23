@@ -1,0 +1,11 @@
+Model Information:
+* title:	Horse
+* source:	https://sketchfab.com/3d-models/horse-dbd3c65e8df94e6d80f5ca95ea0c6977
+* author:	Nicole Harris (https://sketchfab.com/16nharris)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Horse" (https://sketchfab.com/3d-models/horse-dbd3c65e8df94e6d80f5ca95ea0c6977) by Nicole Harris (https://sketchfab.com/16nharris) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
